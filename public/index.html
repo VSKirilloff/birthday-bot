@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>С днём рождения, Серёга 🎉</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<canvas id="particles" aria-hidden="true"></canvas>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+  <div class="hero-glow g1" aria-hidden="true"></div>
+  <div class="hero-glow g2" aria-hidden="true"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Сюрприз для именинника</div>
+    <h1 class="hero-title">
+      С&nbsp;днём<br>рождения,<br><em>Серёга</em>&nbsp;<span class="emoji-pop">🎉</span>
+    </h1>
+    <p class="hero-sub">
+      Сегодня мы собрали тебя из воспоминаний, слов, шуток и&nbsp;любви людей рядом.
+    </p>
+    <a href="#superpowers" class="cta-btn">
+      <span>Смотреть сюрприз</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </a>
+  </div>
+  <div class="hero-scroll-hint" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- S1: SUPERPOWERS -->
+<section class="chapter chapter-light" id="superpowers">
+  <div class="chapter-inner">
+    <p class="chapter-num">01</p>
+    <h2 class="chapter-title">Серёга, может ты не знаешь, но ты&nbsp;супергерой&nbsp;вот с&nbsp;такими суперспособностями:</h2>
+    <div class="quote-grid" id="grid-superpower"></div>
+  </div>
+</section>
+
+<!-- S2: PLANS -->
+<section class="chapter chapter-warm" id="plans">
+  <div class="chapter-inner">
+    <p class="chapter-num">02</p>
+    <h2 class="chapter-title">И&nbsp;у&nbsp;нас БОЛЬШИЕ планы на&nbsp;тебя:</h2>
+    <div class="ribbon-list" id="grid-future"></div>
+  </div>
+</section>
+
+<!-- S3: IMPRESSIONS -->
+<section class="chapter chapter-light" id="impressions">
+  <div class="chapter-inner">
+    <p class="chapter-num">03</p>
+    <h2 class="chapter-title">Когда-то давно, когда мы&nbsp;только встретились:</h2>
+    <div class="memory-grid" id="grid-impression"></div>
+  </div>
+</section>
+
+<!-- S4: CONGRATS -->
+<section class="chapter chapter-dark" id="congrats">
+  <div class="chapter-inner">
+    <p class="chapter-num chapter-num--light">04</p>
+    <h2 class="chapter-title chapter-title--light">Мы&nbsp;желаем тебе:</h2>
+    <div class="congrats-stack" id="grid-congrats"></div>
+  </div>
+</section>
+
+<!-- S5: GIFTS -->
+<section class="chapter chapter-light" id="gifts">
+  <div class="chapter-inner">
+    <p class="chapter-num">05</p>
+    <h2 class="chapter-title">Если&nbsp;бы можно было подарить тебе что угодно — я&nbsp;бы&nbsp;подарил:</h2>
+    <div class="gift-grid" id="grid-gift"></div>
+  </div>
+</section>
+
+<!-- S6: PHOTOS -->
+<section class="chapter chapter-warm" id="photos">
+  <div class="chapter-inner">
+    <p class="chapter-num">06</p>
+    <h2 class="chapter-title">Таким мы&nbsp;тебя видим:</h2>
+    <div class="masonry" id="grid-photos">
+      <p class="gallery-empty hidden" id="photos-empty">Фотографий пока нет</p>
+    </div>
+  </div>
+</section>
+
+<!-- S7: VOICES -->
+<section class="chapter chapter-light" id="voices">
+  <div class="chapter-inner">
+    <p class="chapter-num">07</p>
+    <h2 class="chapter-title">А&nbsp;теперь послушай нас&nbsp;🙂</h2>
+    <div class="voice-grid" id="grid-voices">
+      <p class="gallery-empty hidden" id="voices-empty">Голосовых пока нет</p>
+    </div>
+  </div>
+</section>
+
+<!-- FINALE -->
+<section class="finale">
+  <div class="finale-glow" aria-hidden="true"></div>
+  <div class="finale-inner">
+    <div class="finale-heart">❤️</div>
+    <h2 class="finale-title">Спасибо тебе за&nbsp;тебя.</h2>
+    <p class="finale-sub">
+      Иногда люди не&nbsp;знают, какое место занимают в&nbsp;жизни других.<br>
+      Теперь знаешь.
+    </p>
+    <div class="finale-names" id="finale-names"></div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

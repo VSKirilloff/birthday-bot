@@ -1,0 +1,5 @@
+{
+  "ignore": ["storage/sessions.json", "storage/wishes.json", "uploads/**"],
+  "watch": ["app.js"],
+  "ext": "js"
+}
